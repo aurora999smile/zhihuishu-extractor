@@ -11,8 +11,8 @@
 // @license      MIT
 // @homepage     https://github.com/aurora999smile/zhihuishu-extractor
 // @supportURL   https://github.com/aurora999smile/zhihuishu-extractor/issues
-// @downloadURL  https://raw.githubusercontent.com/aurora999smile/zhihuishu-extractor/main/智慧树作业题目提取器（精准DOM版）.user.js
-// @updateURL    https://raw.githubusercontent.com/aurora999smile/zhihuishu-extractor/main/智慧树作业题目提取器（精准DOM版）.meta.js
+// @downloadURL  https://raw.githubusercontent.com/aurora999smile/zhihuishu-extractor/main/zhihuishu-extractor.user.js
+// @updateURL    https://raw.githubusercontent.com/aurora999smile/zhihuishu-extractor/main/zhihuishu-extractor.meta.js
 // ==/UserScript==
 
 (function() {

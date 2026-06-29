@@ -15,7 +15,7 @@
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 浏览器扩展
 2. 点击下方链接安装脚本：
 
-   [直接安装脚本](https://raw.githubusercontent.com/aurora999smile/zhihuishu-extractor/main/智慧树作业题目提取器（精准DOM版）.user.js)
+   [直接安装脚本](https://raw.githubusercontent.com/aurora999smile/zhihuishu-extractor/main/zhihuishu-extractor.user.js)
 
    或在 Tampermonkey 中新建脚本，将代码粘贴进去。
 
